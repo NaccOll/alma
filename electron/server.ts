@@ -9865,6 +9865,7 @@ Write it in the same language as the user's message (or the agent's reply if the
                         title: t.title || '',
                         projectId: t.workspaceId ?? null,
                         cwd: ws && !ws.remoteHostId && !ws.isTemporary ? ws.path : null,
+                        model: t.model ?? null,
                         effort: t.reasoningEffort ?? null,
                     };
                 },
